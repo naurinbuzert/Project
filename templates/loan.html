@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loan Approval Prediction</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        form {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 50%;
+            border-radius: 10px;
+        }
+        input {
+            margin: 5px;
+            padding: 8px;
+            width: 80%;
+        }
+        button {
+            padding: 10px;
+            background: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        h2 {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Loan Approval Prediction</h1>
+
+<form action="/predict" method="post">
+
+<input type="number" name="Age" placeholder="Age" required>
+<input type="number" name="Gender" placeholder="Gender (0/1)" required>
+<input type="number" name="Education" placeholder="Education (0/1)" required>
+<input type="number" name="Income" placeholder="Income" required>
+<input type="number" name="Emp_exp" placeholder="Experience" required>
+<input type="number" name="Home_ownership" placeholder="Home Ownership (0/1)" required>
+<input type="number" name="loan_amnt" placeholder="Loan Amount" required>
+<input type="number" name="loan_intent" placeholder="Loan Intent" required>
+<input type="number" name="loan_int_rate" placeholder="Interest Rate" required>
+<input type="number" name="loan_percent_income" placeholder="Loan Percent Income" required>
+<input type="number" name="cb_person_cred_hist_length" placeholder="Credit History Length" required>
+<input type="number" name="credit_score" placeholder="Credit Score" required>
+<input type="number" name="previous_loan_defaults_on_file" placeholder="Previous Defaults (0/1)" required>
+
+<button type="submit">Predict</button>
+
+</form>
+
+<h2>{{ prediction_text }}</h2>
+
+</body>
+</html>
